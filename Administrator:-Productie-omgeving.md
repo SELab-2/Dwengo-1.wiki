@@ -36,6 +36,10 @@ WIP
 
 WIP
 
+**Keycloak (Identity Provider) configuratie**
+
+WIP (zie ook [Comment by @geraldschmittinger](https://github.com/SELab-2/Dwengo-1/pull/74#discussion_r1980282845))
+
 **SSL aanzetten**
 
 WIP
