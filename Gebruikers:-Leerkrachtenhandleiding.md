@@ -4,8 +4,6 @@ Welkom bij de leerkrachtenhandleiding van Dwengo-1. Deze handleiding beschrijft 
 
 Deze handleiding is bedoeld voor leerkrachten die graag meer zouden leren over hoe ze maximaal gebruik kunnen maken van de website.
 
-# Home pagina
-
 # Klassen
 
 ### Aanmaken
@@ -16,8 +14,8 @@ Deze handleiding is bedoeld voor leerkrachten die graag meer zouden leren over h
 
 ### Aanmaken
 
-#### Via de home-pagina
+### Vooruitgang bekijken
 
 ### Beheren
 
-# Taal aanpassen
+# Leerpaden
