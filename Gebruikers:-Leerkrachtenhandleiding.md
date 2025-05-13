@@ -1,6 +1,6 @@
 Welkom bij de leerkrachtenhandleiding van Dwengo-1. Deze handleiding beschrijft alle mogelijke dingen die u kunt doen op de website als leerkracht.
 
-##### Doelpubliek
+**Doelpubliek**
 
 Deze handleiding is bedoeld voor leerkrachten die graag meer zouden leren over hoe ze maximaal gebruik kunnen maken van de website.
 
