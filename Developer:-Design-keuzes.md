@@ -43,6 +43,10 @@ Dit project maakt gebruik van ESCMAScript Modules (ESM). Er wordt geen gebruik g
 - :white_check_mark: ESM wordt als (meer) future-proof gezien dan CJS. Zo kan dit project langer ontwikkeld worden zonder ernstig *refactoring*.
 - :white_check_mark: ESM is deel van [de ECMAScript specificatie](https://262.ecma-international.org/), waardoor er tijdens de ontwikkeling teruggevallen kan worden op bestaande specificaties als dat nodig is.
 
+### Caching: Memcached
+
+TODO()
+
 ## Frameworks
 
 ### Frontend: Vue.js
