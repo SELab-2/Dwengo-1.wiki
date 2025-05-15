@@ -43,6 +43,11 @@ Dit project maakt gebruik van ESCMAScript Modules (ESM). Er wordt geen gebruik g
 - :white_check_mark: ESM wordt als (meer) future-proof gezien dan CJS. Zo kan dit project langer ontwikkeld worden zonder ernstig *refactoring*.
 - :white_check_mark: ESM is deel van [de ECMAScript specificatie](https://262.ecma-international.org/), waardoor er tijdens de ontwikkeling teruggevallen kan worden op bestaande specificaties als dat nodig is.
 
+### Identity Provider (IDP): Keycloak
+
+TL;DR Je kan eenders wat kiezen, zolang het Oauth2 ondersteund.
+TODO()
+
 ### Caching: Memcached
 
 Om herhalingen van dezelfde request naar de (langzame) dwengo.org API sneller te laten verlopen, maakt Dwengo-1 gebruik van caching. De twee meest gekende manieren om dat te doen zijn [Redis](https://redis.io/) en [Memcached](https://github.com/memcached/memcached). Dit project gebruikt Memcached.
