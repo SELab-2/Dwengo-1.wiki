@@ -113,9 +113,13 @@ WIP
 
 ## Gebruikers beheren
 
-WIP
+Gebruikers worden beheerd via de Identity Provider (IDP) interface.
+
+In de standaardinstallatie is dit Keycloak. Zie [Managing Users - Keycloak](https://www.keycloak.org/docs/latest/server_admin/index.html#assembly-managing-users_server_administration_guide) voor meer informatie.
+
+Zie de respectievelijke informatie voor de gekozen IDP indien een aangepaste installatie wordt gebruikt.
 
 ## Onderhoud
 
-WIP
+WIP Hoe updaten bij nieuwe release?
 
