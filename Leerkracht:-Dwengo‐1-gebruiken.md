@@ -45,10 +45,33 @@ De uitgenodigde leerkracht kan de uitnodiging nu vinden in de overzichtspagina v
 
 # Opdrachten
 
+Binnen een klas is het mogelijk om opdrachten aan te maken. Aan een opdracht hangt een leerpad vast. De leerlingen kunnen dan (in groep) alle onderdelen oplossen binnen het leerpad. 
+
 ### Aanmaken
 
-### Vooruitgang bekijken
+Het aanmaken van een opdracht kan op twee manieren. Via de pagina van een leerpad of via het tabblad 'opdrachten'. Beide komen op hetzelfde neer.
+
+We beginnen met te navigeren naar een leerpad. Daar vinden we onderaan links op de pagina een knop 'Als opdracht geven'. Als we hier op drukken komen we terecht op de pagina waar we verdere info over de opdracht kunnen ingeven. 
+
+![image](https://github.com/user-attachments/assets/9561470e-3409-42ca-9341-2ffaf4d2a707)
+
+Op deze pagina geven we een titel, klas, deadline en beschrijving in. Ook kunnen we op deze pagina de leerlingen in groepen plaatsen. Dan drukken we op de knop 'aanmaken'.
+
+![image](https://github.com/user-attachments/assets/fad20bb2-f831-4505-8e4f-9f3b5fc27d01)
+![image](https://github.com/user-attachments/assets/e9c8d85c-c1de-4d77-b5db-b1672df22331)
+
+Zo komen we terecht over de overzichtspagina van de opdracht die we net hebben aangemaakt.
+
+![image](https://github.com/user-attachments/assets/b390fd7b-786d-471d-b262-cd0a963e6e20)
 
 ### Beheren
 
+Op de pagina van een opdracht kunnen we die beheren. We kunnen het leerpad bekijken, de opdracht verwijderen en kijken naar de vooruitgang van de groepen.
+
+### Vooruitgang 
+
+Door te drukken op op de knop 'leerpad' komen we terecht op de pagina van het leerpad. Daar kunnen we links ervoor kiezen om de voortgang van een bepaalde groep te bekijken. Zo kunnen we voor de leerobjecten waar een indiening mogelijk is die indiening bekijken.
+
 # Leerpaden
+
+Leerpaden zijn trajecten die bestaan uit leerobjecten. Een leerobject kan een stuk tekst zijn met al dan niet een vraag op het einde. De leerobjecten in een leerpad volgen vaak een logische volgorde of gedachtestroom. Van deze leerpaden kun je opdrachten maken.
