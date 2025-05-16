@@ -243,9 +243,9 @@ De huidige configuratie draait Keycloak in ontwikkelmodus. Indien Dwengo-1 in pr
 
 **Alternatieve Identity Providers configureren**
 
-Dwengo-1 laat toe om alternatieve Identity Providers te gebruiken. Elke Identity Provider die de OpenID Connect standaard volgt, kan gebruikt worden.
+Dwengo-1 laat toe om alternatieve Identity Providers te gebruiken. Elke Identity Provider die de OpenID Connect (OIDC) standaard volgt, kan gebruikt worden.
 
-Er werden nog geen alternatieve Identity Providers getest. Heb je een alternatieve Identity Provider getest? [Laat het ons weten.](https://github.com/SELab-2/Dwengo-1/blob/dev/CONTRIBUTING.md)
+Er werden nog geen alternatieve Identity Providers door Dwengo-1 getest, maar een overzicht van OIDC providers kan je [hier terugvinden](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-oidc/#deployment-guildes). Heb je een alternatieve Identity Provider getest? [Laat het ons weten.](https://github.com/SELab-2/Dwengo-1/blob/dev/CONTRIBUTING.md)
 
 **Caching configureren**
 
