@@ -75,3 +75,7 @@ Door te drukken op op de knop 'leerpad' komen we terecht op de pagina van het le
 # Leerpaden
 
 Leerpaden zijn trajecten die bestaan uit leerobjecten. Een leerobject kan een stuk tekst zijn met al dan niet een vraag op het einde. De leerobjecten in een leerpad volgen vaak een logische volgorde of gedachtestroom. Van deze leerpaden kun je opdrachten maken.
+
+## Leerpaden aanmaken
+
+TODO
