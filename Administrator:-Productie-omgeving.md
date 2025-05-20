@@ -227,11 +227,7 @@ Om Postgres in command line mode te starten, gebruik het volgende commando:
 psql
 ```
 
-Er verschijnt een prompt `>`. Vul daar de volgende lijnen in, waarin je `username` en `password` vervangt door de juiste waarden, en bevestig de lijnen met de Enter toets:
-
-```shell
-CREATE USER.... WIP
-```
+Maak een nieuwe gebruiker aan in de databank.
 
 Je kan het prompt stoppen door `quit;` in te geven.
 
@@ -249,7 +245,7 @@ Er werden nog geen alternatieve Identity Providers door Dwengo-1 getest, maar ee
 
 **Caching configureren**
 
-WIP
+We maken gebruik van [Memcached](https://www.memcached.org/). Voor meer informatie over de configuratie, zie [Memcached documentatie](https://docs.memcached.org/serverguide/configuring/).
 
 **Broncode voorbereiden**
 
