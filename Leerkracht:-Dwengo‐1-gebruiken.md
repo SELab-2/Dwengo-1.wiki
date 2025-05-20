@@ -110,7 +110,7 @@ Om meer hierover te weten te komen zoek bijvoorbeeld naar "markdown cheatsheet".
 
 #### metadata.json
 
-Het bestand metadata.json beschrijft hoe de website moet omgaan met het bestand content.md. Hieronder geven we een voorbeeld invulling. Er wordt verder ingegaan op elke 'property'.
+Het bestand metadata.json beschrijft hoe de website moet omgaan met het bestand content.md. Hieronder geven we een voorbeeld invulling. Er wordt verder ingegaan op elke 'property'. Vergeet niet: tekst moet tussen apostroffen " staan, getallen en booleans (true of false) niet.
 
 ```json
 {
@@ -161,3 +161,21 @@ Het bestand metadata.json beschrijft hoe de website moet omgaan met het bestand 
 - **return_value**: Kopieer maar gewoon van het voorbeeld voor deze.
 - **available**: Kan je dit leerobject gebruiken? Zet maar op true anders kun je het niet gebruiken in je eigen leerpad.
 
+Voila! Met een beetje geluk heb je nu je eerste leerobject. 
+
+#### Preview
+
+Om een preview te krijgen van wat je net hebt gemaakt kun je naar de home-pagina gaan op de website en 'Eigen leerinhoud' selecteren.
+
+![image](https://github.com/user-attachments/assets/155b8ab8-45c5-4c35-9837-a1c5c8980960)
+
+Vooraleer je het leerobject kunt uploaden moeten we er eerst een zipbestand van maken. Het is aangeraden van even op te zoeken hoe dit moet als je dat niet weet. Klaar? Alright let's go. Druk op 'leerobject uploaden', selecteer het zipbestand dat je net hebt gemaakt en druk op uploaden.
+
+![image](https://github.com/user-attachments/assets/6b957e62-c172-4e56-8c4b-94345e7e43eb)
+![image](https://github.com/user-attachments/assets/41227011-461f-4b74-ae24-3cdf8f6d6024)
+
+Je kunt nu een preview krijgen van je leerobject door links op het vinkje te klikken.
+
+![image](https://github.com/user-attachments/assets/f60b7794-04ca-4656-9c9e-0f93a300e4cd)
+
+Als alles goed is gegaan kun krijg je dan rechts een voorbeeld! 
