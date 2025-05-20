@@ -1,5 +1,3 @@
-## Je omgeving opzetten
-
 ## Tips & tricks
 
 Verder delen we graag nog enkele tips & tricks die handig kunnen zijn tijdens de ontwikkeling van Dwengo-1 maar ook bij andere projecten.
