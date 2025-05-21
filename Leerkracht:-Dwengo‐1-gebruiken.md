@@ -81,8 +81,7 @@ Om handmatig groepen samen te stellen kan je op het plusje duwen om extra groepe
 
 ![image](https://github.com/user-attachments/assets/b384cc68-ad35-47c7-84a2-8b48480c0465)
 
-
-![image](https://github.com/user-attachments/assets/75e500b4-1b4c-4415-9121-2c50cc1e83d6)
+![image](https://github.com/user-attachments/assets/678a489f-db9c-41ff-bd7a-0c2ddc25b769)
 
 ### Beheren
 
