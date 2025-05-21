@@ -32,7 +32,6 @@ Leerlingen kunnen de klas toetreden door naar hun eigen klasoverzichtspagina te 
 
 #### Leerkrachten toevoegen
 
-TODO: foto aanpassen naar nieuwe versie met gebruikersnaam
 Om leerkrachten toe te voegen moet je hun gebruikersnaam hebben. Deze kunnen ze vinden door bovenaan op het profiel icoontje te drukken.
 ![image](https://github.com/user-attachments/assets/c9787d9e-0cb9-4f03-a390-94b5b7a21aae)
 
@@ -57,12 +56,26 @@ We beginnen met te navigeren naar een leerpad. Daar vinden we onderaan links op 
 
 Op deze pagina geven we een titel, klas, deadline en beschrijving in. Ook kunnen we op deze pagina de leerlingen in groepen plaatsen. Dan drukken we op de knop 'aanmaken'.
 
-![image](https://github.com/user-attachments/assets/fad20bb2-f831-4505-8e4f-9f3b5fc27d01)
-![image](https://github.com/user-attachments/assets/e9c8d85c-c1de-4d77-b5db-b1672df22331)
+![image](https://github.com/user-attachments/assets/c1facdc7-4440-42b7-a190-1f3d0b5e6b63)
+![image](https://github.com/user-attachments/assets/8c2e4b0d-0a20-4220-ba0c-3f0aa55cddfd)
 
 Zo komen we terecht over de overzichtspagina van de opdracht die we net hebben aangemaakt.
 
-![image](https://github.com/user-attachments/assets/b390fd7b-786d-471d-b262-cd0a963e6e20)
+![image](https://github.com/user-attachments/assets/116794f5-4755-4881-97c9-0d48be51cfef)
+
+Hier kan je de opdracht verder finetunen door een beschrijving en deadline toe te voegen. Druk op het potloodje om de opdracht te bewerken en op het save-knopje om de veranderingen op te slaan.
+
+Een opdracht kan gegeven worden aan de hele klas of aan enkele leden van de klas. Dit kan door op het potloodje te drukken in de tabel rechts op de pagina. In deze tabel komen alle groepen te staan. De vooruitgang van elke groep wordt voorgesteld door een balkje met het percentage van de opdracht die ze al gemaakt hebben. Groepen kunnen willekeurig samengesteld worden of handmatig.
+
+<afbeelding tabel>
+
+<afbeelding keuze>
+
+![image](https://github.com/user-attachments/assets/ccfd372b-9d56-4f43-8c69-6a9ea91398eb)
+
+<afbeelding handmatig>
+
+![image](https://github.com/user-attachments/assets/75e500b4-1b4c-4415-9121-2c50cc1e83d6)
 
 ### Beheren
 
