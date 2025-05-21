@@ -34,7 +34,7 @@ Leerlingen kunnen de klas toetreden door naar hun eigen klasoverzichtspagina te 
 
 TODO: foto aanpassen naar nieuwe versie met gebruikersnaam
 Om leerkrachten toe te voegen moet je hun gebruikersnaam hebben. Deze kunnen ze vinden door bovenaan op het profiel icoontje te drukken.
-![image](https://github.com/user-attachments/assets/691544ca-f8c2-44df-aff8-4322db0bdba8)
+![image](https://github.com/user-attachments/assets/c9787d9e-0cb9-4f03-a390-94b5b7a21aae)
 
 Vul de gebruikersnaam in en druk op de knop 'uitnodigen'.
 ![image](https://github.com/user-attachments/assets/07ca7eb0-de58-4fe6-a310-7f097cd0e67c)
