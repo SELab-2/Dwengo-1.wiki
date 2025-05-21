@@ -63,24 +63,24 @@ Op deze pagina is het ook mogelijk om deel te nemen aan een klas. Voeg de code d
 
 ## Opdrachten
 
-<!-- voeg afbeelding toe -->
+![image](https://github.com/user-attachments/assets/6254cfcb-1615-42ad-bed0-7a3213e7f156)
 
 Bekijk alle opdrachten die je kreeg op deze pagina. De opdrachten worden gesorteerd op dichtsbijzijnde deadline. Wanneer de deadline voorbij is, wordt ze in het rood weergegeven, wanneer de deadline de volgende dag afloopt, kleurt ze oranje. Druk op een opdracht om gedetailleerde informatie te zien.
 
-<!-- voeg afbeelding toe -->
+![image](https://github.com/user-attachments/assets/396771a4-9b52-4f5f-9d7d-4c22dbc73407)
 
 Bij een opdracht wordt de titel, een beschrijving en de groepsleden waarmee de opdracht gemaakt moet worden opgelijst. Een balk toont de vooruitgang die de groep al gemaakt heeft. Een opdracht is steeds verbonden met een leerpad. Drukken op *LEERPAD* navigeert de student naar een leerpad die hij als opdracht gekregen heeft.
 
-![image](https://github.com/user-attachments/assets/ed0d9598-cd69-475e-a4e8-ba1e4af5cc17)
+![image](https://github.com/user-attachments/assets/b95ad462-5595-4a46-a539-0f95baaf9fba)
 
 Een leerpad die als opdracht gegeven werd, wordt aangeduid met *OPDRACHT*. Wanneer een leerobject gemaakt werd, door een vraag op te lossen, of te markeren als *opgelost*, komt een groen vinkje naast de titel van dit leerobject in de linkerkolom.
 
-![image](https://github.com/user-attachments/assets/bc7729f6-dd80-4dab-b7b8-141008e567fd)
+![image](https://github.com/user-attachments/assets/d30e7674-2695-44b6-b1c4-be23c7de242d)
 
 Stel een vraag over een leerobject of over de opdracht zelf. De leerkracht kan hierop antwoorden, de antwoorden vind je onderaan het leerobject. Een vraagteken naast de titel duidt aan dat bij dit object een vraag gesteld werd, door jou of door je groepsgenoten.
 
-<!-- voeg foto toe van de vragen -->
+![image](https://github.com/user-attachments/assets/88f8c175-3f73-4c0e-9af0-1781e7a4fd98)
 
-<!-- pas deze documentatie aan om meer recente screenshots te tonen -->
+Via de link *bekijk vragen in discussions* kom je op de discussions page terecht. Hier komt een overzicht van alle leerpaden. Deze kan je openklappen door erop te duwen. Dit zal alle objecten tonen die erin zitten, waarbij de vragen en antwoorden die bij dit leerobject horen, rechts op de pagina komen te staan.
 
 
