@@ -59,21 +59,28 @@ Op deze pagina geven we een titel, klas, deadline en beschrijving in. Ook kunnen
 ![image](https://github.com/user-attachments/assets/c1facdc7-4440-42b7-a190-1f3d0b5e6b63)
 ![image](https://github.com/user-attachments/assets/8c2e4b0d-0a20-4220-ba0c-3f0aa55cddfd)
 
-Zo komen we terecht over de overzichtspagina van de opdracht die we net hebben aangemaakt.
+Zo komen we terecht op de overzichtspagina van de opdracht die we net hebben aangemaakt.
 
 ![image](https://github.com/user-attachments/assets/116794f5-4755-4881-97c9-0d48be51cfef)
 
 Hier kan je de opdracht verder finetunen door een beschrijving en deadline toe te voegen. Druk op het potloodje om de opdracht te bewerken en op het save-knopje om de veranderingen op te slaan.
 
+![image](https://github.com/user-attachments/assets/4c87e646-5ef2-452a-91fb-e7c189d8605d)
+
 Een opdracht kan gegeven worden aan de hele klas of aan enkele leden van de klas. Dit kan door op het potloodje te drukken in de tabel rechts op de pagina. In deze tabel komen alle groepen te staan. De vooruitgang van elke groep wordt voorgesteld door een balkje met het percentage van de opdracht die ze al gemaakt hebben. Groepen kunnen willekeurig samengesteld worden of handmatig.
 
-<afbeelding tabel>
+![image](https://github.com/user-attachments/assets/0d508cf3-e066-4af3-bf00-f38c05cdac17)
 
-<afbeelding keuze>
+Druk op *Groepeer willekeurig* om de studenten willekeurig in groepen te verdelen. Kies hierbij een groepsaantal en druk op *genereren*. Klap de groep open om te zien welke studenten ze bevat.
 
 ![image](https://github.com/user-attachments/assets/ccfd372b-9d56-4f43-8c69-6a9ea91398eb)
 
-<afbeelding handmatig>
+Om handmatig groepen samen te stellen kan je op het plusje duwen om extra groepen aan te maken. Sleep de studenten naar de groep waarin je ze wilt steken.
+
+![image](https://github.com/user-attachments/assets/7864b57a-2730-4e66-95ec-0be24fb9ac4a)
+
+![image](https://github.com/user-attachments/assets/b384cc68-ad35-47c7-84a2-8b48480c0465)
+
 
 ![image](https://github.com/user-attachments/assets/75e500b4-1b4c-4415-9121-2c50cc1e83d6)
 
