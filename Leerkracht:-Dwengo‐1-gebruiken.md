@@ -26,7 +26,7 @@ Nu heb je een nieuwe klas aangemaakt. Als je drukt op de naam van de klas kun je
 
 #### Leerlingen toevoegen
 
-Leerlingen kunnen de klas toetreden door naar hun eigen klasoverzichtspagina te gaan en de deelcode in te vullen (Zie handleiding voor studenten TODO LINK). Eens ze dat hebben gedaan kun je de leerling weigeren of accepteren. 
+Leerlingen kunnen de klas toetreden door naar hun eigen klasoverzichtspagina te gaan en de deelcode in te vullen (Zie handleiding voor studenten). Eens ze dat hebben gedaan kun je de leerling weigeren of accepteren. 
 ![image](https://github.com/user-attachments/assets/e92a6442-7b74-4c8c-8b78-20e17b6abe9a)
 ![image](https://github.com/user-attachments/assets/3d850ab8-ca5d-4e59-ae41-eafa0f9cbbf1)
 
