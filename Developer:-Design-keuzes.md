@@ -49,7 +49,7 @@ Dwengo-1 maakt gebruik van [OpenID Connect](https://openid.net/developers/how-co
 
 Voorlopig werd enkel Keycloak getest, en die wordt ook gebruikt in de voorbeelden. Een overzicht van gekende OpenID Connect providers kunnen [hier](https://docs.nginx.com/nginx/admin-guide/security-controls/configuring-oidc/#deployment-guildes) teruggevonden worden.
 
-Heb je een provider getest? Laat het ons weten.
+Heb je een provider getest? [Laat het ons weten](https://github.com/SELab-2/Dwengo-1/blob/dev/CONTRIBUTING.md).
 
 ### Caching: Memcached
 
