@@ -15,8 +15,8 @@ Net zoals in het echt, bestaan er op de website klassen. Hieronder vind je een o
 Om te beginnen moet je een naam ingeven voor de nieuwe klas.
 ![image](https://github.com/user-attachments/assets/7dcc4156-2bad-4f20-af5c-9a353852eb26)
 
-Daarna druk je op de knop 'aanmaken'. Je zult een pop-up zien met de share-code van de klas. Deze kun je doorsturen naar leerlingen om ze de mogelijkheid te geven de klas toe te treden.
-![image](https://github.com/user-attachments/assets/fde3f7ae-6873-46df-a186-27b78ecb4bd3)
+Daarna druk je op de knop 'aanmaken'. Je zult een pop-up zien met de share-code van de klas. Deze kun je doorsturen naar leerlingen om ze de mogelijkheid te geven de klas toe te treden. Verder kan je op de link duwen en deze doorsturen. Na inloggen kunnen de studenten deze link in hun zoekbalk plakken waarna de code voor hen automatisch ingevuld wordt.
+![image](https://github.com/user-attachments/assets/69670a3b-bb6a-4893-b8ca-b46af3e70015)
 
 Nu heb je een nieuwe klas aangemaakt. Als je drukt op de naam van de klas kun je die beheren. Hieronder wordt er daar dieper op ingegaan.
 ![image](https://github.com/user-attachments/assets/5d022403-2591-4841-889c-db96733dd01c)
